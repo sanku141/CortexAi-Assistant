@@ -28,7 +28,7 @@ if not OPENAI_API_KEY:
 def aiProcess(command):
     client = OpenAI(api_key=OPENAI_API_KEY)
     completion = client.chat.completions.create(
-        model="gpt-3.5-turbo",
+        model="gpt-5.6-terra",
         messages=[
             {"role": "system", "content": "You are Cortex, a helpful AI assistant like chatgpt."},
             {"role": "user", "content": command}
